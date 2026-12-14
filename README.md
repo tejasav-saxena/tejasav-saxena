@@ -1,123 +1,70 @@
-# Hey there! 👋
+# Hey there! 
 
-I'm **Tejasav Saxena**, a CompTIA Security+ certified Information Security professional based in India, with hands-on experience at Salesforce and a Master's degree in Cybersecurity from UPES, Dehradun.
+I'm **Tejasav Saxena**, an Information Security professional from India, an ex-Salesforce intern, CompTIA Security+ certified, and an MCA Cybersecurity graduate from UPES.
 
-My work revolves around **Governance, Risk & Compliance (GRC), IT Audit, Security Assurance, Risk Management, and Data Privacy.**
+I'm passionate about cybersecurity and curious about how organizations manage risks, protect information, and build digital trust.
 
-I enjoy understanding how organizations manage security risks, implement effective controls, and translate regulatory requirements into practical security solutions.
+My interests lie at the intersection of **Governance, Risk & Compliance (GRC), IT Audit, Data Privacy, Security Assurance, and AI Security.**
 
-I believe cybersecurity is not just about protecting systems — it's about building trust, managing risk, and enabling businesses to operate securely.
+I enjoy exploring security frameworks, understanding the logic behind security controls, and turning theoretical knowledge into practical solutions.
 
----
+##  What I've Built
 
-## 💼 Professional Experience
+### SOC 2 Type II Implementation & IT Audit Simulation Lab
 
-**Information Security Associate Intern | Salesforce**
+A hands-on simulation featuring **38 security controls, 16 control gaps, 10 audit workpapers, and 12 draft security policies**, covering ITGC testing, risk assessments, evidence management, and audit readiness.
 
-February 2026 – July 2026 | Hyderabad, India
+[GitHub Repository](https://github.com/tejasav-saxena/Ironwood-Remit-SOC2-Audit-Lab) | [GitHub Pages – Live Demo](https://tejasav-saxena.github.io/Ironwood-Remit-SOC2-Audit-Lab/)
 
-- Completed **160+ enterprise security assessments**.
-- Achieved **99% SLA adherence** and closed 31 cases within 25 days.
-- Mapped security controls against **5+ industry-standard frameworks**.
-- Supported SOC 2 control mapping across **6+ Salesforce products**.
-- Contributed to risk assessments, audit readiness, gap identification, and remediation tracking.
-- Collaborated with cross-functional stakeholders across multiple security domains.
+### Data Subject Rights (DSR) Operating Model
 
----
+An end-to-end privacy governance project featuring **6 governance work products, 9 request categories, and 12 exception scenarios**, covering risk-based identity verification, automated SLA monitoring, and regulatory compliance.
 
-## 🚀 Featured Projects
+[GitHub Repository](https://github.com/tejasav-saxena/data-subject-rights-operating-model) | [GitHub Pages – Live Demo](https://tejasav-saxena.github.io/data-subject-rights-operating-model/) | [ GRC Lab Portfolio](https://grclab.io/portfolio/tejasav-saxena)
 
-### 1. SOC 2 Type II Implementation & IT Audit Simulation Lab
+## What I Work With
 
-An interactive GRC and IT Audit simulation designed to replicate real-world security compliance and audit operations.
-
-- 38 security controls
-- 16 identified control gaps
-- 10 audit workpapers
-- 12 draft security policies
-- ITGC testing and risk assessments
-- Audit evidence management and PBC tracking
-- Exception management
-
-[GitHub Repository](https://github.com/tejasav-saxena/Ironwood-Remit-SOC2-Audit-Lab) | [Live Demo](https://tejasav-saxena.github.io/Ironwood-Remit-SOC2-Audit-Lab/)
-
-### 2. Data Subject Rights (DSR) Operating Model
-
-An end-to-end privacy governance project aligned with GDPR, CCPA/CPRA, and India's DPDP Act concepts.
-
-- 6 privacy governance work products
-- 9 data subject request categories
-- 12 exception scenarios
-- Risk-based identity verification
-- Automated SLA monitoring
-- Privacy compliance KPIs
-
-[GitHub Repository](https://github.com/tejasav-saxena/data-subject-rights-operating-model) | [Live Demo](https://tejasav-saxena.github.io/data-subject-rights-operating-model/) | [GRC Lab](https://grclab.io/portfolio/tejasav-saxena)
-
----
-
-## 🛡️ Core Competencies
-
-| Domain | Skills |
+| Domain | Skills & Knowledge |
 |---|---|
-| Governance, Risk & Compliance | Risk Assessments, Risk Registers, Risk Treatment, Gap Analysis |
-| IT Audit | ITGC, Control Testing, Evidence Management, Audit Readiness |
+| GRC & Risk Management | Risk Assessments, Risk Registers, Risk Scoring, Risk Treatment, Gap Analysis |
+| IT Audit & Compliance | ITGC, Control Mapping & Testing, Audit Readiness, Evidence Management |
 | Security Assurance | SIG, CAIQ, VSA, RFP, RFI, Vendor Due Diligence |
-| Security Risk Operations | Remediation Tracking, Exception Management, SLA Monitoring |
-| Data Privacy | DSR Management, Identity Verification, Privacy Governance |
+| Security Risk Operations | Remediation Tracking, Policy Exception Management, Risk Escalation, SLA Monitoring |
 | Security Frameworks | ISO 27001, SOC 2, NIST CSF, PCI DSS, CSA CCM |
-| Privacy Regulations | GDPR, CCPA/CPRA, DPDP Act |
-| Tools | Loopio, Compliance Portals |
+| Data Privacy | GDPR, CCPA/CPRA, DPDP Act, DSR Management |
+| Tools & Platforms | Loopio, Compliance Portals, TryHackMe, LetsDefend |
 
----
-
-## 🎓 Education
-
-- **Master of Computer Applications – Cybersecurity** | UPES, Dehradun (2024–2026)
-- **Bachelor of Computer Applications** | Regional College of Professional Studies & Research, Bareilly (2021–2023)
-
----
-
-## 📜 Certifications & Professional Learning
+##  Certifications & Learning
 
 - CompTIA Security+
-- Security Engineer Certificate – TryHackMe
-- Information Security Specialist – LetsDefend
-- ISO/IEC 27001 Information Security Associate – SkillFront
-- CGRC Mastery – Udemy
+- Security Engineer — TryHackMe
+- Information Security Specialist — LetsDefend
+- ISO/IEC 27001 Information Security Associate — SkillFront
+- CGRC Mastery — Udemy
 - Digital Personal Data Protection Act (DPDPA)
 
----
+## A Little About Me
 
-## 🏆 Cybersecurity Achievements
+- Previously worked with the Information Security team at Salesforce, completing 160+ enterprise security assessments.
+- Ranked in the **top 3% on [TryHackMe](https://tryhackme.com/p/TejasavSaxena)**, with 112+ rooms and 30+ badges.
+- I believe compliance is more than checking boxes.
+- I enjoy learning by building and experimenting.
+- Curious about the *why* behind every security control.
+- Always a learner, occasionally a builder.
 
-- Ranked in the **top 3% on TryHackMe**.
-- Completed **112+ hands-on cybersecurity rooms**.
-- Earned **30+ cybersecurity badges**.
-- Practical learning across vulnerability assessment, network security, threat detection, and incident response.
+## Currently Exploring
 
-[View my TryHackMe Profile](https://tryhackme.com/p/TejasavSaxena)
+- AI & LLM Security
+- Privacy Engineering
+- Security & Compliance Automation
+- Cloud Security
+- Practical implementations of security frameworks
 
----
+## Find Me Elsewhere
 
-## 🌱 A Little More About Me
-
-- I believe compliance should go beyond checkboxes.
-- I enjoy turning security frameworks into actionable controls.
-- I build practical labs to bridge the gap between theory and implementation.
-- I see every security gap as an opportunity for improvement.
-- I'm committed to continuous learning in cybersecurity.
-
----
-
-## 🔗 Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/tejasav-saxena-cs/)
-- 📧 [Email](mailto:tejasavsaxena2209@gmail.com)
-- 🛡️ [TryHackMe](https://tryhackme.com/p/TejasavSaxena)
-- 📂 [GRC Portfolio](https://grclab.io/portfolio/tejasav-saxena)
-- 💻 [GitHub](https://github.com/tejasav-saxena)
+- [LinkedIn](https://www.linkedin.com/in/tejasav-saxena-cs/)
+- [tejasavsaxena2209@gmail.com](mailto:tejasavsaxena2209@gmail.com)
 
 ---
 
-*Turning security frameworks into practical controls, risks into actionable insights, and knowledge into demonstrable skills.*
+*Turning curiosity into knowledge, knowledge into practice, and practice into impact.*
