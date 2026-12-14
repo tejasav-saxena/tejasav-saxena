@@ -1,6 +1,6 @@
 # Hey there! 
 
-I'm **Tejasav Saxena**, an Information Security professional from India, an ex-Salesforce intern, CompTIA Security+ certified, and an MCA Cybersecurity graduate from UPES.
+I'm **Tejasav Saxena**, an Information Security professional from India, an ex-Salesforce Infosec intern, CompTIA Security+ certified, and an MCA Cybersecurity graduate from UPES.
 
 I'm passionate about cybersecurity and curious about how organizations manage risks, protect information, and build digital trust.
 
