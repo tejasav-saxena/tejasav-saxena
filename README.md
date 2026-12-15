@@ -53,7 +53,7 @@ An end-to-end privacy governance project featuring **6 governance work products,
 
 ## A Little About Me
 
-- Previously worked with the Information Security team at Salesforce, completing 160+ enterprise security assessments.
+- Former Information Security Associate Intern at Salesforce, with hands-on experience in GRC, security assurance, risk management, and audit readiness.
 - Ranked in the **top 3% on [TryHackMe](https://tryhackme.com/p/TejasavSaxena)**, with 112+ rooms and 30+ badges.
 - I believe compliance is more than checking boxes.
 - I enjoy learning by building and experimenting.
